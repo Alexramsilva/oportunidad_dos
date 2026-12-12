@@ -45,7 +45,8 @@ TICKERS = ["GAPB.MX","SPY", "GRUMAB.MX",  "NVDA","QUBT", "QTUM", "VOO", "HG=F",
 "RLHA.MX", "SPORTS.MX", "VASCONI.MX", "ARKB", "BTCW", "BTCO", "BITB",
 "HODL", "EZBC", "FBTC", "BRRR", "GBTC", "DEFI", "IBIT", "ACWI",
 "FAS", "SPXL", "TECL", "IAU", "NU", "MELI", "META", "TBBB",
-"JPM", "NFLX", "IONQ", "RGTI", "PLTR", "SOFI", "HOOD", "FRES.MX", "MCHI", "INDA", "TSM", "AMD", "GOOGL", "AMZN","V"
+"JPM", "NFLX", "IONQ", "RGTI", "PLTR", "SOFI", "HOOD", "FRES.MX", "MCHI", "INDA", 
+"TSM", "AMD", "GOOGL", "AMZN","V", "MU", "LITE", "WDC", "MRNA", "STX",
 ]
 
 st.image("NQH.svg", caption="", width=400)
